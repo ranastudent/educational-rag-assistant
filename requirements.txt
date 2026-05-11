@@ -1,0 +1,15 @@
+transformers
+sentence-transformers
+faiss-cpu
+langchain
+pymupdf
+pypdf
+numpy
+pandas
+scikit-learn
+langdetect
+torch
+accelerate
+bitsandbytes
+jupyter
+ipykernel
